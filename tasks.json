@@ -1,0 +1,57 @@
+[
+    {
+        "id": 1,
+        "title": "Complete Python Assignment",
+        "description": "Finish the Smart To-Do List Manager project with all features",
+        "priority": "High",
+        "category": "Academic",
+        "due_date": "2026-06-30",
+        "created_at": "2026-06-24T10:00:00",
+        "completed": false,
+        "completed_at": null
+    },
+    {
+        "id": 2,
+        "title": "Review Data Structures Notes",
+        "description": "Go through linked lists, stacks, and queues chapters",
+        "priority": "Medium",
+        "category": "Study",
+        "due_date": "2026-06-28",
+        "created_at": "2026-06-24T10:15:00",
+        "completed": false,
+        "completed_at": null
+    },
+    {
+        "id": 3,
+        "title": "Buy Groceries",
+        "description": "Milk, eggs, bread, vegetables, and fruits",
+        "priority": "Low",
+        "category": "Personal",
+        "due_date": "2026-06-25",
+        "created_at": "2026-06-24T10:30:00",
+        "completed": false,
+        "completed_at": null
+    },
+    {
+        "id": 4,
+        "title": "Set Up GitHub Repository",
+        "description": "Create repo, add README, push initial commit",
+        "priority": "High",
+        "category": "Academic",
+        "due_date": "2026-06-26",
+        "created_at": "2026-06-24T11:00:00",
+        "completed": true,
+        "completed_at": "2026-06-24T14:30:00"
+    },
+    {
+        "id": 5,
+        "title": "Morning Workout Routine",
+        "description": "30 min cardio + 20 min stretching",
+        "priority": "Medium",
+        "category": "Health",
+        "due_date": "2026-06-24",
+        "created_at": "2026-06-23T22:00:00",
+        "completed": true,
+        "completed_at": "2026-06-24T20:22:16.875307"
+    }
+]
